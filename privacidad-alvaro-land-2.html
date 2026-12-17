@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121c49">
+<meta name="referrer" content="no-referrer">
+<title>Política de privacidad · Alvaro Land 2</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light;--ink:#131f45;--text:#2c3956;--link:#3549ad;--rule:#dae2ee;--bg:#fbfcff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);background:var(--bg);font:1.04rem/1.66 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+article{overflow-wrap:anywhere}
+article[hidden]{display:none}
+[lang=ar]{line-height:1.9;font-family:Tahoma,"Noto Sans Arabic","Segoe UI",Arial,sans-serif}
+article:lang(ja),article:lang(zh){line-height:1.85;line-break:strict}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:#132172;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #ee8500;outline-offset:4px}
+h1,h2,p{margin:0}
+h1,h2,strong{color:var(--ink)}
+.container{width:min(1110px,91%);margin-inline:auto}
+.hero{background:#121c49;color:#fff;isolation:isolate;position:relative;overflow:hidden}
+.hero .container{position:relative;padding-block:2.6rem 3.2rem}
+.brand{font:800 1.24rem/1.25 system-ui,sans-serif;display:flex;align-items:center;width:fit-content;gap:12px}
+.brand b{color:#ffdc66}
+.brand svg{height:31px;width:31px}
+.hero h1{color:white;line-height:1.16;font-weight:780;font-size:clamp(2rem,4.35vw,3.04rem);max-width:76%;margin-block:1.05rem .73rem}
+.hero time{font-size:.92rem;color:#c5d5ff;font-weight:540}
+h1:lang(ar),h2:lang(ar){line-height:1.55}
+.scene{position:absolute;height:100%;width:100%;inset:0;z-index:-1;overflow:hidden}
+.scene svg{display:block;position:absolute;inset-block-end:0;inset-inline-end:max(0px,calc((100vw - 1360px) / 2));height:100%;width:auto;aspect-ratio:220/80}
+[dir=rtl] .scene svg{transform:scaleX(-1)}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#121c49 0%,#121c49 41%,transparent 72%)}
+[dir=rtl] .scene::after{transform:scaleX(-1)}
+.bar{background:white;border-bottom:1px solid var(--rule)}
+.languages{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.22rem;padding-block:.75rem}
+.languages a{text-decoration:none;color:#354064;font-size:.925rem;font-weight:600;display:inline-flex;align-items:center;justify-content:center;line-height:1.45;min-height:40px;padding:.44rem .82rem;border-radius:.42rem}
+.languages a:hover,.toc a:hover{color:var(--link);background:#eef1ff}
+.languages a[aria-current]{background:#263992;color:white}
+.layout{display:grid;grid-template-columns: minmax(222px,25%) minmax(0,1fr);column-gap:clamp(2rem,6.6vw,6.4rem);padding-block:3rem 4rem;align-items:start}
+aside{font-size:.94rem;position:sticky;top:1.5rem}
+.by{font-size:.85rem;font-weight:630;line-height:1.48;color:#56637f;display:block;margin-bottom:.5rem}
+.who{font-size:1.04rem;font-weight:710;color:var(--ink);display:block;line-height:1.5}
+address{font-style:normal;padding-bottom:1.45rem;border-bottom:1px solid var(--rule);margin-bottom:1.5rem}
+address a{font-size:.92rem;display:inline-block;margin-top:.25rem}
+.toc a{padding:.37rem .3rem;margin-inline:-.3rem;display:flex;gap:.62rem;color:#32415f;font-size:.93rem;font-weight:540;text-decoration:none;line-height:1.52;border-radius:4px}
+.toc small{color:#657393;line-height:1.85;font-size:.76rem;font-weight:700;font-variant-numeric:tabular-nums}
+.copy{max-width:46rem;min-width:0}
+.intro{background:#edf2ff;border-radius:.7rem;padding:1.4rem 1.6rem;display:grid;grid-template-columns:auto 1fr;gap:1.12rem;align-items:start;color:#2d4071}
+.intro p:first-child{color:#172855;font-size:1.085rem;line-height:1.55;font-weight:660}
+.intro p+p{margin-top:.6rem;font-size:.965rem}
+.intro svg{margin-top:.24rem;width:1.55rem;height:1.55rem}
+section{padding-block:2.25rem 2.45rem;scroll-margin-block-start:1rem}
+section+section{border-top:1px solid var(--rule)}
+h2{font-size:clamp(1.34rem,2.4vw,1.58rem);line-height:1.26;font-weight:725;margin-bottom:1rem;text-wrap:pretty}
+section p+p{margin-top:.96rem}
+section:target h2{text-decoration:underline;text-decoration-color:#ffce55;text-underline-offset:.27em;text-decoration-thickness:3px}
+footer{padding-top:1.35rem;border-top:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:#64718b;font-size:.9rem;font-weight:600}
+@media(max-height:680px){aside{position:static}}
+@media(max-width:980px){
+ .languages{justify-content:center;gap:.18rem}
+ .languages a{padding:.4rem .59rem;font-size:.9rem}
+ .layout{column-gap:2.2rem}
+ .scene::after{background:linear-gradient(90deg,#121c49 45%,transparent 85%)}
+}
+@media(max-width:840px){
+ .layout{display:block;padding-block:1.5rem 2.5rem}
+ .layout,.languages{max-width:43rem}
+ .hero .container{max-width:43rem;padding-block:2rem 2.45rem}
+ .languages{display:grid;grid-template-columns:repeat(5,1fr);padding-block:.56rem}
+ .languages a{padding-inline:.25rem}
+ aside{position:static}
+ address{margin-bottom:1.15rem;border:0;padding:0}
+ .who{display:inline-block;margin-inline-end:.8rem}
+ .by{margin-bottom:.22rem}
+ .toc{display:none}
+ .intro{padding:1.1rem 1.15rem;gap:.8rem}
+ .intro svg{width:1.25rem;height:1.25rem}
+ section{padding-block:1.9rem}
+ .scene svg{height:82%}
+}
+@media(max-width:590px){
+ body{font-size:1rem}
+ .hero .container{padding-block:1.5rem 2rem}
+ .brand{font-size:1.015rem;gap:9px}
+ .brand svg{height:24px;width:24px}
+ .hero h1{font-size:clamp(1.56rem,7.14vw,2.1rem);max-width:97%;margin-block:.88rem .6rem}
+ .hero time{font-size:.825rem}
+ .scene svg{height:68%;inset-inline-end:-6%}
+ .scene::after{background:linear-gradient(90deg,#121c49 25%,#121c49bd 67%,#121c4910 100%)}
+ .container{width:90%}
+ .languages{grid-template-columns:repeat(3,minmax(0,1fr));gap:.15rem .38rem}
+ .languages a{font-size:.88rem;min-height:38px;padding-inline:.1rem}
+ .layout{padding-block-start:1.24rem}
+ .intro{display:block;padding:1rem 1.12rem;border-inline-start:4px solid #6079dd}
+ .intro svg{display:none}
+ .intro p:first-child{font-size:1.01rem}
+ section{padding-block:1.7rem}
+}
+@media print{
+ body{font-size:10.7pt;color:#000;background:white}
+ .bar,.toc,.scene,footer,.brand svg,.intro svg{display:none}
+ .hero{background:white;color:black}
+ .hero .container,.layout{padding-block:6pt}
+ .hero time,.hero h1,.brand b,.intro p{color:#111}
+ h1,h2{break-after:avoid}
+ .hero h1{font-size:22pt;max-width:100%}
+ .layout,.intro{display:block;padding:0}
+ aside{position:static}
+ .container,.copy{width:100%;max-width:none}
+ address{padding:5pt 0;margin-bottom:10pt}
+ section{padding-block:10pt}
+ p{orphans:3;widows:3}
+}
+@media(max-width:590px){
+ .hero h1:lang(de){font-size:clamp(1.28rem,6.6vw,1.98rem)}
+ .hero h1:lang(ja){font-size:clamp(1.34rem,6.6vw,1.98rem)}
+ .hero h1{line-break:strict;text-wrap:balance}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="star" viewBox="0 0 16 16">
+ <g shape-rendering="crispEdges">
+ <path fill="#f2a037" d="M7 0h2v2h1v2h1v1h5v2h-1v1h-1v1h-1v1h-1v2h1v4h-2v-1H9v-1H7v1H5v1H3v-4h1v-2H3V9H2V8H1V7H0V5h5V4h1V2h1z"/>
+ <path fill="#ffda50" d="M7 0h2v2h1v2h1v1h5v1h-1v1h-1v1h-1v1h-2v2h1v3h-1v-1H9v-1H7v1H5v1H4v-3h1V9H3V8H2V7H1V6H0V5h5V4h1V2h1z"/>
+ <path fill="#fff7b2" d="M7 1h1v2H7v2H6v1H2V5h3V4h1V2h1z"/>
+ </g>
+</symbol>
+<symbol id="heart" viewBox="0 0 13 12">
+ <g shape-rendering="crispEdges"><path fill="#354bb2" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1H4V9H3V8H2V7H1V6H0V2h1Z"/><path fill="#a5cbff" d="M2 2h3v1H3v1H2z"/></g>
+</symbol>
+<symbol id="spark" viewBox="0 0 5 5"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2Z"/></symbol>
+<symbol id="pine" viewBox="0 0 13 24"><path d="M6 0h1v3h1v2h1v2h1v2H9v2h2v2h1v2h-2v2h2v2h1v2H8v3H5v-3H0v-2h1v-2h2v-2H1v-2h1v-2h2V9H3V7h1V5h1V3h1z"/></symbol>
+<symbol id="land" viewBox="0 0 220 80">
+<g shape-rendering="crispEdges">
+ <g fill="#889feb"><path d="M22 44h1v1h-1zm18-34h1v1h-1zm21 26h1v1h-1zm18-21h1v1h-1zm19 17h1v1h-1zm9-13h1v1h-1zm17 19h1v1h-1zm8-30h1v1h-1zm21 28h1v1h-1zm29-1h1v1h-1zm20-27h1v1h-1zM177 7h1v1h-1zM190 27h1v1h-1zM201 34h1v1h-1zM144 20h1v1h-1zM118 6h1v1h-1zM97 5h1v1h-1Z"/>
+ <use href="#spark" x="48" y="23" width="3" height="3"/><use href="#spark" x="95" y="47" width="4" height="4"/><use href="#spark" x="210" y="24" width="3" height="3"/></g>
+ <g fill="#fce7a8"><use href="#spark" x="126" y="21" width="5" height="5"/><use href="#spark" x="142" y="36" width="3" height="3"/><use href="#spark" x="189" y="13" width="4" height="4"/><use href="#spark" x="89" y="17" width="3" height="3"/></g>
+ <path fill="#ffe38b" d="M159 13h8v1h3v2h2v2h2v3h1v7h-1v3h-2v2h-2v2h-3v1h-8v-1h-3v-2h-2v-2h-2v-3h-1v-7h1v-3h2v-2h2v-2h3z"/>
+ <path fill="#fff3bb" d="M159 13h8v1h3v2h2v2h1v9h-2v3h-3v2h-3v1h-9v-2h-3v-3h-2v-7h1v-3h2v-2h2v-2h3z"/>
+ <path fill="#3a4f9d" d="M75 66h9v-5h7v-4h6v-5h4v-4h5v-4h7v4h5v4h5v4h7v-4h6v-4h5v-3h4v-2h9v3h5v4h5v3h6v-4h5v-5h5v-4h4v-4h6v-4h8v4h4v4h6v4h4v4h8v32H75z"/>
+ <path fill="#596ec6" d="M96 53h5v-5h5v-4h7v4h-5v4h-5v4h-7zM130 53h6v-5h5v-3h4v-2h9v3h-7v3h-4v3h-6v4h-7zM170 49h5v-5h5v-4h4v-4h6v-4h8v4h-6v4h-5v4h-4v4h-6v4h-7z"/>
+ <path fill="#263677" d="M0 72h77v-4h19v-3h17v-6h10v-4h12v3h11v4h8v-3h11v-4h11v-3h10v-3h12v-3h14v-3h8v37H0z"/>
+ <g fill="#19265a"><use href="#pine" x="96" y="53" width="13" height="24"/><use href="#pine" x="107" y="58" width="10" height="19"/><use href="#pine" x="189" y="43" width="18" height="33"/><use href="#pine" x="206" y="31" width="21" height="40"/></g>
+ <path fill="#102046" d="M0 78h96v-4h57v-6h30v-6h37v18H0z"/>
+ <path fill="#36a999" d="M96 74h57v-6h30v-6h37v5h-35v6h-30v6H96z"/>
+ <path fill="#86e4a6" d="M96 74h57v-6h30v-6h37v2h-35v6h-30v6H96z"/>
+ <path fill="#5ed5a3" d="M167 68v-6h1v3h2v-3h1v6zm6 0v-4h2v2h2v2zm-49 6v-4h-2v-2h3v3h2v-4h1v7z"/>
+ <path fill="#fdcf6e" d="M126 64h3v3h-3zM169 59h3v3h-3z"/>
+</g>
+</symbol></defs></svg>
+<main>
+<article lang="es" dir="ltr" id="es" aria-labelledby="es-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="es-title">Política de privacidad</h1>
+<time datetime="2026-12-17">Última actualización · 17 de diciembre de 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es" aria-current="true">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Desarrollador y responsable del tratamiento</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="En esta página" class="toc"><span class="by">En esta página</span><a href="#es-1"><small aria-hidden="true">01</small><span>Tu partida</span></a><a href="#es-2"><small aria-hidden="true">02</small><span>Anuncios y menores</span></a><a href="#es-3"><small aria-hidden="true">03</small><span>Compra para quitar anuncios</span></a><a href="#es-4"><small aria-hidden="true">04</small><span>Consultas y conservación</span></a><a href="#es-5"><small aria-hidden="true">05</small><span>Bases jurídicas y seguridad</span></a><a href="#es-6"><small aria-hidden="true">06</small><span>Tus derechos y los de tu familia</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>Tu progreso se guarda en el móvil. Los anuncios son aptos para menores y no se personalizan para nadie. La única compra opcional sirve para quitar los anuncios.</p><p>Si eres menor, pide ayuda a una persona adulta antes de comprar o enviar un correo.</p></div></div>
+<section id="es-1" tabindex="-1"><h2>Tu partida</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> guarda en tu dispositivo los coleccionables, los niveles completados con sus estrellas y tus mejores tiempos. Así puedes retomar la partida y consultar tus marcas. No necesitas crear una cuenta del juego. El desarrollador no recibe una copia de tu partida.</p>
+<p>Al pausar, el juego usa temporalmente en memoria una imagen del propio juego para desenfocar el fondo. Al cerrar la pausa, se descarta la imagen. Esta función no accede a la cámara ni a la galería.</p>
+<p><strong>Para borrar el progreso</strong>, abre Ajustes de Android, busca <bdi dir="ltr">Alvaro Land 2</bdi> en Aplicaciones y elige Almacenamiento y Borrar datos. También puedes desinstalar el juego. La partida local se perderá. Si Android ha hecho una copia de seguridad, podría restaurarla al reinstalar.</p></section>
+<section id="es-2" tabindex="-1"><h2>Anuncios y menores</h2>
+<p>El juego también está dirigido a menores de 13 años. Aplicamos la misma protección a todas las personas, incluso si desconocemos su edad. No usamos el identificador de publicidad de Android, perfiles de intereses ni anuncios basados en visitas anteriores.</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> gestiona las solicitudes de anuncios y <bdi dir="ltr">Unity Ads</bdi> los muestra según el contexto. Al recibir la señal de protección infantil, Unity puede tratar tu dirección IP para determinar la región aproximada y un identificador de instalación para servir anuncios. También se procesan eventos como visualizaciones, clics y fallos técnicos para medir el funcionamiento, facturar y evitar fraudes.</p>
+<p>Unity puede compartir los datos necesarios con sus filiales, incluida ironSource, y proveedores técnicos. Según la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Política de privacidad de Unity</a>, ciertos registros de interacción asociados a la instalación y de transacciones publicitarias pueden conservarse hasta 24 meses. Las familias también pueden contactar con <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="es-3" tabindex="-1"><h2>Compra para quitar anuncios</h2>
+<p>Si eliges quitar los anuncios, <bdi dir="ltr">Google Play</bdi> gestiona el pago con tu cuenta de Google. El juego comprueba el producto, el estado de la compra y su código de verificación para activar la opción. El desarrollador no recibe el número completo de tu tarjeta.</p>
+<p>Borrar la partida no cancela la compra ni borra los registros de Google. Google puede conservarlos por motivos fiscales, de contabilidad y de prevención del fraude. Consulta la <a href="https://policies.google.com/privacy?hl=es">Política de Privacidad de Google</a> y los <a href="https://policies.google.com/technologies/retention?hl=es">plazos de conservación de Google</a>.</p></section>
+<section id="es-4" tabindex="-1"><h2>Consultas y conservación</h2>
+<p>Si escribes a <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>, el responsable y su proveedor de correo tratarán tu dirección y el contenido del mensaje para atender la consulta. No envíes contraseñas, datos de tarjeta ni información innecesaria sobre menores.</p>
+<p>Eliminamos los mensajes al resolver la consulta, salvo lo imprescindible para cumplir obligaciones legales o defender reclamaciones durante los plazos aplicables. Borrar la aplicación no elimina los correos ni los datos ya enviados a los proveedores.</p></section>
+<section id="es-5" tabindex="-1"><h2>Bases jurídicas y seguridad</h2>
+<p>Cuando se aplica el Reglamento General de Protección de Datos (RGPD), tratamos los datos necesarios para prestar el servicio y gestionar la compra en virtud del contrato. Nos basamos en el interés legítimo para atender consultas, financiar el juego con anuncios contextuales y prevenir fraudes, siempre que no prevalezcan tus derechos, en especial los de los menores. También cumplimos las obligaciones legales aplicables.</p>
+<p>Si hace falta consentimiento, lo pedimos antes de tratar los datos o acceder al dispositivo y no iniciamos los servicios de anuncios sin obtenerlo. Cuando corresponda, deberá darlo o autorizarlo un progenitor o tutor. Puedes retirarlo escribiéndonos al correo de contacto. Esto no afecta al tratamiento anterior.</p>
+<p>Limitamos el acceso a las consultas y los servicios publicitarios de Unity cifran los datos en tránsito. Los proveedores pueden tratar datos fuera del Espacio Económico Europeo, incluso en Estados Unidos. Cuando corresponde, se aplican decisiones de adecuación o cláusulas contractuales tipo. Puedes pedir una copia de las garantías aplicables.</p></section>
+<section id="es-6" tabindex="-1"><h2>Tus derechos y los de tu familia</h2>
+<p>Escribe a <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> para solicitar acceso, rectificación, eliminación, limitación o portabilidad de tus datos, o para oponerte al tratamiento cuando proceda. Los padres o tutores también pueden revisar los datos de sus hijos, pedir que se borren y rechazar que se sigan recogiendo o utilizando. Podemos pedir la información mínima necesaria para comprobar tu identidad y representación.</p>
+<p>Puedes presentar una reclamación ante tu autoridad de protección de datos. En España puedes acudir a la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos (AEPD)</a>. Si cambia esta política, publicaremos aquí la nueva versión con su fecha.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#es">Volver arriba ↑</a></footer>
+</div></div>
+</article>
+<article lang="en" dir="ltr" id="en" aria-labelledby="en-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="en-title">Privacy Policy</h1>
+<time datetime="2026-12-17">Last updated · December 17, 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en" aria-current="true">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Developer and data controller</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="On this page" class="toc"><span class="by">On this page</span><a href="#en-1"><small aria-hidden="true">01</small><span>Your saved game</span></a><a href="#en-2"><small aria-hidden="true">02</small><span>Ads and children</span></a><a href="#en-3"><small aria-hidden="true">03</small><span>Removing ads</span></a><a href="#en-4"><small aria-hidden="true">04</small><span>Support and retention</span></a><a href="#en-5"><small aria-hidden="true">05</small><span>Legal bases and security</span></a><a href="#en-6"><small aria-hidden="true">06</small><span>Your family&#x27;s rights</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>Your progress stays on your device. Ads are suitable for children and are never personalized. The only optional purchase removes ads.</p><p>If you are underage, ask an adult for help before buying anything or sending an email.</p></div></div>
+<section id="en-1" tabindex="-1"><h2>Your saved game</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> stores collectibles, completed levels and their stars, and your best times on your device. This lets you pick up where you left off and see your records. You do not need a game account. The developer does not receive a copy of your saved game.</p>
+<p>When you pause, the game briefly keeps an image of the game itself in memory to blur the background. It discards the image when you close the pause screen. This feature does not access your camera or photo library.</p>
+<p><strong>To erase your progress</strong>, open Android Settings, find <bdi dir="ltr">Alvaro Land 2</bdi> under Apps, then choose Storage and Clear data. You can also uninstall the game. You will lose your local progress. If Android backed it up, it may restore it when you reinstall.</p></section>
+<section id="en-2" tabindex="-1"><h2>Ads and children</h2>
+<p>The game also welcomes children under 13. We use the same safeguards for everyone, even when we do not know their age. We do not use the Android advertising ID, interest profiles or ads based on previous visits.</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> manages ad requests and <bdi dir="ltr">Unity Ads</bdi> shows contextual ads. When Unity receives the child protection signal, it may process your IP address to determine your approximate region and an installation identifier to deliver ads. Events such as ad views, clicks and technical failures are also processed to measure performance, handle billing and prevent fraud.</p>
+<p>Unity may share necessary information with affiliates, including ironSource, and technical service providers. Under the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Privacy Policy for Players</a>, certain interaction records linked to an installation and ad transaction records may be kept for up to 24 months. Families can also contact <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="en-3" tabindex="-1"><h2>Removing ads</h2>
+<p>If you choose to remove ads, <bdi dir="ltr">Google Play</bdi> handles the payment through your Google account. The game checks the product, purchase status and purchase token to enable the option. The developer does not receive your full card number.</p>
+<p>Erasing progress does not cancel the purchase or erase Google's records. Google may retain them for tax, accounting and fraud prevention purposes. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention periods</a>.</p></section>
+<section id="en-4" tabindex="-1"><h2>Support and retention</h2>
+<p>If you write to <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>, the controller and the email provider process your email address and message to answer your request. Please leave out passwords, card details and unnecessary information about children.</p>
+<p>We delete messages once the request is resolved, except for information strictly needed to meet legal duties or defend claims for the applicable period. Removing the app does not erase emails or data already sent to providers.</p></section>
+<section id="en-5" tabindex="-1"><h2>Legal bases and security</h2>
+<p>Where the General Data Protection Regulation (GDPR) applies, we process data needed to provide the service and handle purchases to perform our contract with you. We rely on legitimate interests to respond to questions, fund the game through contextual ads and prevent fraud, unless your rights take priority. We give particular weight to children's rights. We also comply with applicable legal obligations.</p>
+<p>Where consent is required, we seek it before processing data or accessing your device. In that case, we do not start ad services without it. A parent or guardian must give or authorize consent where applicable. You may withdraw it by emailing us. This does not affect earlier processing.</p>
+<p>We restrict access to support messages. Unity's ad services encrypt data in transit. Providers may process data outside the European Economic Area, including in the United States. Where required, transfers rely on adequacy decisions or standard contractual clauses. You can request a copy of the applicable safeguards.</p></section>
+<section id="en-6" tabindex="-1"><h2>Your family&#x27;s rights</h2>
+<p>Email <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> to ask for access, correction, deletion, restriction or portability of your data, or to object to processing where applicable. Parents or guardians can also review their child's data, ask us to delete it and refuse further collection or use. We may ask for the minimum information needed to verify your identity and authority.</p>
+<p>You can complain to your local data protection authority. In Spain, you can contact the <a href="https://www.aepd.es/">Spanish Data Protection Agency (AEPD)</a>. If this policy changes, we will post the dated revision here.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#en">Back to top ↑</a></footer>
+</div></div>
+</article>
+<article lang="pt-PT" dir="ltr" id="pt" aria-labelledby="pt-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="pt-title">Política de privacidade</h1>
+<time datetime="2026-12-17">Última atualização · 17 de dezembro de 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt" aria-current="true">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Programador e responsável pelo tratamento</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="Nesta página" class="toc"><span class="by">Nesta página</span><a href="#pt-1"><small aria-hidden="true">01</small><span>O teu progresso</span></a><a href="#pt-2"><small aria-hidden="true">02</small><span>Anúncios e crianças</span></a><a href="#pt-3"><small aria-hidden="true">03</small><span>Compra para remover anúncios</span></a><a href="#pt-4"><small aria-hidden="true">04</small><span>Apoio e conservação</span></a><a href="#pt-5"><small aria-hidden="true">05</small><span>Fundamentos jurídicos e segurança</span></a><a href="#pt-6"><small aria-hidden="true">06</small><span>Os teus direitos e os da tua família</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>O teu progresso fica guardado no telemóvel. Os anúncios são adequados para crianças e não são personalizados para ninguém. A única compra opcional permite remover os anúncios.</p><p>Se és menor, pede ajuda a um adulto antes de fazeres uma compra ou enviares um e-mail.</p></div></div>
+<section id="pt-1" tabindex="-1"><h2>O teu progresso</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> guarda no dispositivo os objetos colecionáveis, os níveis concluídos com as respetivas estrelas e os teus melhores tempos. Assim, podes retomar o jogo e consultar os teus recordes. Não precisas de criar uma conta. O programador não recebe uma cópia do teu progresso.</p>
+<p>Quando fazes uma pausa, o jogo mantém temporariamente em memória uma imagem do próprio jogo para desfocar o fundo. Ao fechares o ecrã de pausa, a imagem é eliminada. Esta função não acede à câmara nem à galeria.</p>
+<p><strong>Para apagar o progresso</strong>, abre as Definições do Android, procura <bdi dir="ltr">Alvaro Land 2</bdi> em Aplicações e seleciona Armazenamento e Limpar dados. Também podes desinstalar o jogo. Perderás o progresso local. Se o Android tiver feito uma cópia de segurança, poderá restaurá-la ao reinstalares o jogo.</p></section>
+<section id="pt-2" tabindex="-1"><h2>Anúncios e crianças</h2>
+<p>O jogo também se destina a crianças com menos de 13 anos. Aplicamos a mesma proteção a todas as pessoas, mesmo quando desconhecemos a sua idade. Não usamos o identificador de publicidade do Android, perfis de interesses nem anúncios baseados em visitas anteriores.</p>
+<p>O <bdi dir="ltr">Unity LevelPlay</bdi> gere os pedidos de anúncios e o <bdi dir="ltr">Unity Ads</bdi> apresenta anúncios contextuais. Ao receber o sinal de proteção de crianças, a Unity pode tratar o teu endereço IP para determinar a região aproximada e um identificador de instalação para apresentar anúncios. São também tratados dados de visualizações, cliques e falhas técnicas para medir o desempenho, processar a faturação e prevenir fraudes.</p>
+<p>A Unity pode partilhar os dados necessários com empresas do grupo, incluindo a ironSource, e prestadores de serviços técnicos. Segundo a <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Política de Privacidade da Unity</a>, certos registos de interação associados à instalação e de transações publicitárias podem ser conservados até 24 meses. As famílias também podem contactar <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="pt-3" tabindex="-1"><h2>Compra para remover anúncios</h2>
+<p>Se optares por remover os anúncios, o <bdi dir="ltr">Google Play</bdi> processa o pagamento através da tua conta Google. O jogo verifica o produto, o estado da compra e o respetivo código de validação para ativar a opção. O programador não recebe o número completo do teu cartão.</p>
+<p>Apagar o progresso não cancela a compra nem apaga os registos da Google. A Google pode conservá-los por motivos fiscais, contabilísticos e de prevenção de fraude. Consulta a <a href="https://policies.google.com/privacy?hl=pt-PT">Política de Privacidade da Google</a> e os <a href="https://policies.google.com/technologies/retention?hl=pt-PT">prazos de conservação da Google</a>.</p></section>
+<section id="pt-4" tabindex="-1"><h2>Apoio e conservação</h2>
+<p>Se escreveres para <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>, o responsável e o fornecedor de correio eletrónico tratam o teu endereço e o conteúdo da mensagem para responder ao pedido. Não envies palavras-passe, dados de cartões nem informações desnecessárias sobre crianças.</p>
+<p>Eliminamos as mensagens quando o pedido fica resolvido, exceto os dados estritamente necessários para cumprir obrigações legais ou assegurar a defesa em caso de litígio durante os prazos aplicáveis. Desinstalar a aplicação não apaga os e-mails nem os dados já enviados aos fornecedores.</p></section>
+<section id="pt-5" tabindex="-1"><h2>Fundamentos jurídicos e segurança</h2>
+<p>Quando se aplica o RGPD, tratamos os dados necessários à prestação do serviço e à gestão da compra para executar o contrato. Temos um interesse legítimo em responder a perguntas, financiar o jogo com anúncios contextuais e prevenir fraudes, desde que os teus direitos não prevaleçam, em especial os das crianças. Cumprimos ainda as obrigações legais aplicáveis.</p>
+<p>Quando é necessário consentimento, pedimo-lo antes de tratar os dados ou aceder ao dispositivo. Quando aplicável, um dos pais ou o representante legal deve dar ou autorizar o consentimento. Se o consentimento for necessário, só iniciamos os serviços de publicidade depois de o obtermos. Podes retirá-lo por e-mail sem afetar o tratamento anterior.</p>
+<p>Restringimos o acesso às mensagens de apoio. Os serviços de publicidade da Unity cifram os dados em trânsito. Os fornecedores podem tratar dados fora do Espaço Económico Europeu, incluindo nos Estados Unidos. Quando aplicável, as transferências baseiam-se em decisões de adequação ou cláusulas contratuais-tipo. Podes pedir uma cópia das garantias aplicáveis.</p></section>
+<section id="pt-6" tabindex="-1"><h2>Os teus direitos e os da tua família</h2>
+<p>Escreve para <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> para pedir acesso, retificação, apagamento, limitação ou portabilidade dos teus dados, ou para te opores ao tratamento quando aplicável. Os pais ou tutores também podem consultar os dados dos filhos, pedir a sua eliminação e recusar novas recolhas ou utilizações. Podemos solicitar os dados mínimos para verificar a identidade e os poderes de representação.</p>
+<p>Podes apresentar uma reclamação à autoridade de proteção de dados do teu país. Em Espanha, podes contactar a <a href="https://www.aepd.es/">Agência Espanhola de Proteção de Dados (AEPD)</a>. Se a política mudar, publicaremos aqui a nova versão datada.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#pt">Voltar ao início ↑</a></footer>
+</div></div>
+</article>
+<article lang="it" dir="ltr" id="it" aria-labelledby="it-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="it-title">Informativa sulla privacy</h1>
+<time datetime="2026-12-17">Ultimo aggiornamento · 17 dicembre 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it" aria-current="true">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Sviluppatore e titolare del trattamento</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="In questa pagina" class="toc"><span class="by">In questa pagina</span><a href="#it-1"><small aria-hidden="true">01</small><span>I tuoi progressi</span></a><a href="#it-2"><small aria-hidden="true">02</small><span>Annunci e bambini</span></a><a href="#it-3"><small aria-hidden="true">03</small><span>Acquisto per rimuovere gli annunci</span></a><a href="#it-4"><small aria-hidden="true">04</small><span>Assistenza e conservazione</span></a><a href="#it-5"><small aria-hidden="true">05</small><span>Basi giuridiche e sicurezza</span></a><a href="#it-6"><small aria-hidden="true">06</small><span>I tuoi diritti e quelli della famiglia</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>I tuoi progressi restano sul dispositivo. Gli annunci sono adatti ai bambini e non vengono personalizzati per nessuno. L’unico acquisto facoltativo permette di rimuovere gli annunci.</p><p>Se sei minorenne, chiedi aiuto a un adulto prima di fare un acquisto o inviare un’email.</p></div></div>
+<section id="it-1" tabindex="-1"><h2>I tuoi progressi</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> salva sul dispositivo gli oggetti collezionabili, i livelli completati con le relative stelle e i tuoi tempi migliori. Puoi così riprendere la partita e consultare i tuoi record. Non serve creare un account. Lo sviluppatore non riceve una copia dei tuoi salvataggi.</p>
+<p>Quando metti in pausa, il gioco conserva temporaneamente in memoria un’immagine della partita per sfocare lo sfondo. L’immagine viene eliminata quando chiudi la schermata di pausa. Questa funzione non accede alla fotocamera né alla galleria.</p>
+<p><strong>Per cancellare i progressi</strong>, apri le Impostazioni di Android, cerca <bdi dir="ltr">Alvaro Land 2</bdi> in App e seleziona Spazio di archiviazione e Cancella dati. Puoi anche disinstallare il gioco. Perderai i progressi locali. Se Android ha creato un backup, potrebbe ripristinarli alla reinstallazione.</p></section>
+<section id="it-2" tabindex="-1"><h2>Annunci e bambini</h2>
+<p>Il gioco si rivolge anche ai bambini sotto i 13 anni. Applichiamo le stesse tutele a tutti, anche quando non conosciamo l’età della persona. Non usiamo l’ID pubblicità di Android, profili di interessi o annunci basati su visite precedenti.</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> gestisce le richieste pubblicitarie e <bdi dir="ltr">Unity Ads</bdi> mostra annunci contestuali. Quando riceve il segnale di protezione dei minori, Unity può trattare l’indirizzo IP per determinare la zona geografica approssimativa e un identificativo dell’installazione per mostrare gli annunci. Dati su visualizzazioni, clic e problemi tecnici servono anche a misurare le prestazioni, gestire la fatturazione e prevenire frodi.</p>
+<p>Unity può condividere i dati necessari con società del gruppo, tra cui ironSource, e fornitori di servizi tecnici. Secondo l’<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">informativa sulla privacy di Unity</a>, alcuni dati sulle interazioni legate all’installazione e sulle transazioni pubblicitarie possono essere conservati fino a 24 mesi. Le famiglie possono anche scrivere a <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="it-3" tabindex="-1"><h2>Acquisto per rimuovere gli annunci</h2>
+<p>Se scegli di rimuovere gli annunci, <bdi dir="ltr">Google Play</bdi> gestisce il pagamento tramite il tuo account Google. Il gioco verifica il prodotto, lo stato dell’acquisto e il relativo codice di verifica per attivare l’opzione. Lo sviluppatore non riceve il numero completo della tua carta.</p>
+<p>Cancellare i progressi non annulla l’acquisto né elimina i dati di Google. Google può conservarli per motivi fiscali, contabili e di prevenzione delle frodi. Consulta l’<a href="https://policies.google.com/privacy?hl=it">informativa sulla privacy di Google</a> e i <a href="https://policies.google.com/technologies/retention?hl=it">tempi di conservazione di Google</a>.</p></section>
+<section id="it-4" tabindex="-1"><h2>Assistenza e conservazione</h2>
+<p>Se scrivi a <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>, il titolare e il fornitore di posta elettronica trattano il tuo indirizzo e il messaggio per risponderti. Non inviare password, dati di carte o informazioni non necessarie sui minori.</p>
+<p>Eliminiamo i messaggi alla chiusura della richiesta. Conserviamo solo quanto strettamente necessario per adempiere agli obblighi di legge o difenderci in caso di controversie, per i termini applicabili. Disinstallare l’app non cancella le email né i dati già inviati ai fornitori.</p></section>
+<section id="it-5" tabindex="-1"><h2>Basi giuridiche e sicurezza</h2>
+<p>Quando si applica il GDPR, trattiamo i dati necessari a fornire il servizio e gestire l’acquisto in esecuzione del contratto. Il nostro legittimo interesse è rispondere alle domande, finanziare il gioco con annunci contestuali e prevenire frodi, salvo che prevalgano i tuoi diritti, in particolare quelli dei minori. Rispettiamo anche gli obblighi di legge applicabili.</p>
+<p>Quando è necessario il consenso, lo richiediamo prima di trattare i dati o accedere al dispositivo. Se previsto, deve darlo o autorizzarlo un genitore o tutore. Se il consenso è necessario, avviamo i servizi pubblicitari solo dopo averlo ottenuto. Puoi revocarlo scrivendoci via email senza pregiudicare il trattamento precedente.</p>
+<p>Limitiamo l’accesso alle richieste di assistenza. I servizi pubblicitari di Unity cifrano i dati in transito. I fornitori possono trattare dati fuori dallo Spazio economico europeo, anche negli Stati Uniti. Se necessario, i trasferimenti si basano su decisioni di adeguatezza o clausole contrattuali standard. Puoi chiedere una copia delle garanzie applicabili.</p></section>
+<section id="it-6" tabindex="-1"><h2>I tuoi diritti e quelli della famiglia</h2>
+<p>Scrivi a <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> per chiedere accesso, rettifica, cancellazione, limitazione o portabilità dei dati, oppure per opporti al trattamento ove previsto. I genitori o tutori possono anche consultare i dati dei figli, chiederne la cancellazione e rifiutare ulteriori raccolte o utilizzi. Possiamo chiedere le informazioni minime per verificare identità e poteri di rappresentanza.</p>
+<p>Puoi presentare un reclamo all’autorità di protezione dei dati del tuo Paese. In Spagna puoi rivolgerti all’<a href="https://www.aepd.es/">Agenzia spagnola per la protezione dei dati (AEPD)</a>. Se questa informativa cambia, pubblicheremo qui la versione aggiornata con la data.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#it">Torna in alto ↑</a></footer>
+</div></div>
+</article>
+<article lang="de" dir="ltr" id="de" aria-labelledby="de-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="de-title">Datenschutzerklärung</h1>
+<time datetime="2026-12-17">Stand · 17. Dezember 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de" aria-current="true">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Entwickler und Verantwortlicher</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="Auf dieser Seite" class="toc"><span class="by">Auf dieser Seite</span><a href="#de-1"><small aria-hidden="true">01</small><span>Dein Spielstand</span></a><a href="#de-2"><small aria-hidden="true">02</small><span>Werbung und Kinder</span></a><a href="#de-3"><small aria-hidden="true">03</small><span>Werbung entfernen</span></a><a href="#de-4"><small aria-hidden="true">04</small><span>Anfragen und Speicherfristen</span></a><a href="#de-5"><small aria-hidden="true">05</small><span>Rechtsgrundlagen und Sicherheit</span></a><a href="#de-6"><small aria-hidden="true">06</small><span>Deine Rechte und die deiner Familie</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>Dein Spielstand bleibt auf deinem Gerät. Alle sehen kindgerechte, nicht personalisierte Werbung. Mit dem einzigen optionalen Kauf kannst du die Werbung entfernen.</p><p>Wenn du minderjährig bist, bitte vor einem Kauf oder dem Versand einer E-Mail eine erwachsene Person um Hilfe.</p></div></div>
+<section id="de-1" tabindex="-1"><h2>Dein Spielstand</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> speichert Sammelobjekte, abgeschlossene Level mit ihren Sternen und deine Bestzeiten auf deinem Gerät. Damit kannst du weiterspielen und deine Rekorde ansehen. Du brauchst kein Spielkonto. Der Entwickler erhält keine Kopie deines Spielstands.</p>
+<p>In der Pause hält das Spiel vorübergehend ein Bild des laufenden Spiels im Arbeitsspeicher, um den Hintergrund weichzuzeichnen. Beim Schließen der Pause wird das Bild verworfen. Diese Funktion greift weder auf die Kamera noch auf die Fotogalerie zu.</p>
+<p><strong>Um den Spielstand zu löschen</strong>, öffne die Android-Einstellungen. Wähle unter Apps zuerst <bdi dir="ltr">Alvaro Land 2</bdi>, dann Speicher und Daten löschen. Du kannst das Spiel auch deinstallieren. Dabei geht der lokale Spielstand verloren. Wenn Android ein Backup erstellt hat, kann es den Spielstand bei einer Neuinstallation wiederherstellen.</p></section>
+<section id="de-2" tabindex="-1"><h2>Werbung und Kinder</h2>
+<p>Das Spiel richtet sich auch an Kinder unter 13 Jahren. Die gleichen Schutzmaßnahmen gelten für alle, auch bei unbekanntem Alter. Wir verwenden weder die Android-Werbe-ID noch Interessenprofile oder Werbung auf Grundlage früherer Besuche.</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> verwaltet Werbeanfragen und <bdi dir="ltr">Unity Ads</bdi> zeigt kontextbezogene Anzeigen an. Erhält Unity das Signal zum Schutz von Kindern, kann Unity deine IP-Adresse zur groben Bestimmung deiner Region und eine Installationskennung zur Auslieferung von Anzeigen verarbeiten. Auch Aufrufe, Klicks und technische Fehler werden verarbeitet, um die Leistung zu messen, Anzeigen abzurechnen und Betrug zu verhindern.</p>
+<p>Unity kann erforderliche Daten an verbundene Unternehmen wie ironSource und technische Dienstleister weitergeben. Laut der <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Datenschutzerklärung von Unity</a> können bestimmte mit der Installation verknüpfte Interaktionsdaten und Aufzeichnungen über Werbetransaktionen bis zu 24 Monate gespeichert werden. Familien können sich auch an <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a> wenden.</p></section>
+<section id="de-3" tabindex="-1"><h2>Werbung entfernen</h2>
+<p>Wenn du die Werbung entfernst, wickelt <bdi dir="ltr">Google Play</bdi> die Zahlung über dein Google-Konto ab. Das Spiel prüft Produkt, Kaufstatus und Kauf-Token, um die Option freizuschalten. Der Entwickler erhält keine vollständige Kartennummer.</p>
+<p>Das Löschen des Spielstands storniert den Kauf nicht und löscht keine Aufzeichnungen bei Google. Google kann diese aus steuerlichen Gründen, zur Buchhaltung und zur Betrugsprävention aufbewahren. Weitere Informationen findest du in der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a> und in den <a href="https://policies.google.com/technologies/retention?hl=de">Angaben zu Googles Speicherfristen</a>.</p></section>
+<section id="de-4" tabindex="-1"><h2>Anfragen und Speicherfristen</h2>
+<p>Wenn du an <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> schreibst, verarbeiten der Verantwortliche und der E-Mail-Anbieter deine Adresse und Nachricht zur Beantwortung deiner Anfrage. Sende keine Passwörter, Kartendaten oder unnötigen Angaben zu Kindern.</p>
+<p>Wir löschen Nachrichten nach Abschluss deiner Anfrage. Nur für gesetzliche Pflichten oder zur Abwehr von Ansprüchen erforderliche Angaben behalten wir für die jeweils geltende Frist. Die Deinstallation des Spiels löscht weder E-Mails noch bereits an Anbieter übermittelte Daten.</p></section>
+<section id="de-5" tabindex="-1"><h2>Rechtsgrundlagen und Sicherheit</h2>
+<p>Wenn die DSGVO gilt, verarbeiten wir die für den Dienst und den Kauf erforderlichen Daten zur Vertragserfüllung. Wir haben ein berechtigtes Interesse daran, Fragen zu beantworten, das Spiel mit kontextbezogener Werbung zu finanzieren und Betrug zu verhindern, sofern deine Rechte nicht überwiegen. Die Rechte von Kindern berücksichtigen wir besonders. Wir erfüllen auch geltende gesetzliche Pflichten.</p>
+<p>Eine erforderliche Einwilligung holen wir vor der Verarbeitung oder dem Zugriff auf dein Gerät ein. Falls nötig, muss eine sorgeberechtigte Person einwilligen oder zustimmen. Ist eine Einwilligung erforderlich, starten wir die Werbedienste erst, wenn sie vorliegt. Du kannst sie jederzeit per E-Mail an uns mit Wirkung für die Zukunft widerrufen.</p>
+<p>Wir beschränken den Zugriff auf Supportanfragen. Die Werbedienste von Unity verschlüsseln Daten bei der Übertragung. Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, auch in den USA. Soweit erforderlich, stützen sich Übermittlungen auf Angemessenheitsbeschlüsse oder Standardvertragsklauseln. Du kannst eine Kopie der geltenden Garantien anfordern.</p></section>
+<section id="de-6" tabindex="-1"><h2>Deine Rechte und die deiner Familie</h2>
+<p>Unter <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> kannst du je nach Rechtslage Auskunft, Berichtigung, Löschung, Einschränkung oder Datenübertragbarkeit verlangen und der Verarbeitung widersprechen. Sorgeberechtigte können die Daten ihres Kindes einsehen, ihre Löschung verlangen und die weitere Erhebung oder Nutzung ablehnen. Wir können die zur Prüfung der Identität und Vertretungsbefugnis unbedingt notwendigen Angaben anfordern.</p>
+<p>Du kannst dich bei deiner Datenschutzaufsichtsbehörde beschweren. In Spanien kannst du dich an die <a href="https://www.aepd.es/">spanische Datenschutzbehörde (AEPD)</a> wenden. Änderungen veröffentlichen wir hier mit dem neuen Datum.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#de">Nach oben ↑</a></footer>
+</div></div>
+</article>
+<article lang="fr" dir="ltr" id="fr" aria-labelledby="fr-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="fr-title">Politique de confidentialité</h1>
+<time datetime="2026-12-17">Dernière mise à jour · 17 décembre 2026</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr" aria-current="true">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">Développeur et responsable du traitement</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="Sur cette page" class="toc"><span class="by">Sur cette page</span><a href="#fr-1"><small aria-hidden="true">01</small><span>Ta sauvegarde</span></a><a href="#fr-2"><small aria-hidden="true">02</small><span>Publicités et enfants</span></a><a href="#fr-3"><small aria-hidden="true">03</small><span>Suppression des publicités</span></a><a href="#fr-4"><small aria-hidden="true">04</small><span>Assistance et conservation</span></a><a href="#fr-5"><small aria-hidden="true">05</small><span>Bases légales et sécurité</span></a><a href="#fr-6"><small aria-hidden="true">06</small><span>Tes droits et ceux de ta famille</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>Ta progression reste sur ton appareil. Les publicités sont adaptées aux enfants et ne sont personnalisées pour personne. Le seul achat facultatif permet de supprimer les publicités.</p><p>Si tu es mineur, demande l’aide d’un adulte avant de faire un achat ou d’envoyer un e-mail.</p></div></div>
+<section id="fr-1" tabindex="-1"><h2>Ta sauvegarde</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> enregistre sur ton appareil les objets à collectionner, les niveaux terminés avec leurs étoiles et tes meilleurs temps. Tu peux ainsi reprendre ta partie et consulter tes records. Tu n’as pas besoin de créer un compte. Le développeur ne reçoit aucune copie de ta sauvegarde.</p>
+<p>Pendant la pause, le jeu garde temporairement en mémoire une image de la partie pour flouter l’arrière-plan. L’image est supprimée quand tu fermes l’écran de pause. Cette fonction n’accède ni à la caméra ni à la galerie de photos.</p>
+<p><strong>Pour effacer ta progression</strong>, ouvre les paramètres Android, cherche <bdi dir="ltr">Alvaro Land 2</bdi> dans Applications, puis choisis Stockage et Effacer les données. Tu peux aussi désinstaller le jeu. Ta sauvegarde locale sera perdue. Si Android en a fait une copie, il pourra la restaurer lors de la réinstallation.</p></section>
+<section id="fr-2" tabindex="-1"><h2>Publicités et enfants</h2>
+<p>Le jeu s’adresse aussi aux enfants de moins de 13 ans. Les mêmes protections s’appliquent à tout le monde, même lorsque l’âge est inconnu. Nous n’utilisons ni l’identifiant publicitaire Android, ni les profils d’intérêts, ni les publicités fondées sur des visites précédentes.</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> gère les demandes de publicité et <bdi dir="ltr">Unity Ads</bdi> affiche des annonces contextuelles. Lorsque Unity reçoit le signal de protection des enfants, Unity peut traiter ton adresse IP pour estimer ta région et un identifiant d’installation pour diffuser les annonces. Les affichages, les clics et les incidents techniques sont aussi traités pour mesurer les performances, gérer la facturation et prévenir la fraude.</p>
+<p>Unity peut communiquer les données nécessaires aux sociétés de son groupe, dont ironSource, et à des prestataires techniques. Selon la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politique de confidentialité de Unity</a>, certaines interactions liées à une installation et certaines transactions publicitaires peuvent être conservées jusqu’à 24 mois. Les familles peuvent également écrire à <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="fr-3" tabindex="-1"><h2>Suppression des publicités</h2>
+<p>Si tu choisis de supprimer la publicité, <bdi dir="ltr">Google Play</bdi> traite le paiement via ton compte Google. Le jeu vérifie le produit, le statut de l’achat et son jeton de validation pour activer l’option. Le développeur ne reçoit pas le numéro complet de ta carte.</p>
+<p>Effacer ta sauvegarde n’annule pas l’achat et n’efface pas les données de Google. Google peut les conserver à des fins fiscales, comptables et de prévention de la fraude. Consulte les <a href="https://policies.google.com/privacy?hl=fr">Règles de confidentialité de Google</a> et les <a href="https://policies.google.com/technologies/retention?hl=fr">durées de conservation de Google</a>.</p></section>
+<section id="fr-4" tabindex="-1"><h2>Assistance et conservation</h2>
+<p>Si tu écris à <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>, le responsable et son prestataire de messagerie traitent ton adresse et ton message pour te répondre. N’envoie pas de mots de passe, de données de carte bancaire ni de renseignements inutiles sur des enfants.</p>
+<p>Nous supprimons les messages une fois la demande résolue. Seules les données strictement nécessaires au respect d’obligations légales ou à la défense de nos droits sont conservées pendant les délais applicables. Désinstaller l’application n’efface ni les e-mails ni les données déjà transmises aux prestataires.</p></section>
+<section id="fr-5" tabindex="-1"><h2>Bases légales et sécurité</h2>
+<p>Lorsque le RGPD s’applique, nous traitons les données nécessaires au service et à la gestion de l’achat pour exécuter le contrat. Nous avons un intérêt légitime à répondre aux questions, à financer le jeu par des publicités contextuelles et à prévenir la fraude, sauf si tes droits prévalent. Les droits des enfants font l’objet d’une attention particulière. Nous respectons aussi nos obligations légales.</p>
+<p>Si un consentement est requis, nous le demandons avant tout traitement concerné ou accès à ton appareil. Un parent ou représentant légal doit, si nécessaire, le donner ou l’autoriser. Lorsque le consentement est requis, nous ne démarrons pas les services publicitaires sans l’avoir obtenu. Tu peux le retirer en nous écrivant par e-mail, sans affecter les traitements antérieurs.</p>
+<p>Nous limitons l’accès aux demandes d’assistance. Les services publicitaires de Unity chiffrent les données en transit. Les prestataires peuvent traiter des données en dehors de l’Espace économique européen, y compris aux États-Unis. Si nécessaire, les transferts reposent sur des décisions d’adéquation ou des clauses contractuelles types. Tu peux demander une copie des garanties applicables.</p></section>
+<section id="fr-6" tabindex="-1"><h2>Tes droits et ceux de ta famille</h2>
+<p>Écris à <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> pour demander l’accès à tes données, leur rectification, leur effacement, la limitation du traitement ou la portabilité, ou pour t’opposer au traitement selon tes droits. Les parents ou tuteurs peuvent aussi consulter les données de leur enfant, demander leur effacement et refuser toute nouvelle collecte ou utilisation. Nous pouvons demander le minimum d’informations nécessaire pour vérifier l’identité et le droit de représentation.</p>
+<p>Tu peux saisir l’autorité de protection des données de ton pays. En Espagne, tu peux contacter l’<a href="https://www.aepd.es/">Agence espagnole de protection des données (AEPD)</a>. En cas de modification, nous publierons ici la nouvelle version datée.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#fr">Haut de page ↑</a></footer>
+</div></div>
+</article>
+<article lang="ja" dir="ltr" id="ja" aria-labelledby="ja-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="ja-title">プライバシーポリシー</h1>
+<time datetime="2026-12-17">最終更新日　2026年12月17日</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja" aria-current="true">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">開発者・データ管理者</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="目次" class="toc"><span class="by">目次</span><a href="#ja-1"><small aria-hidden="true">01</small><span>セーブデータ</span></a><a href="#ja-2"><small aria-hidden="true">02</small><span>広告と子どもの保護</span></a><a href="#ja-3"><small aria-hidden="true">03</small><span>広告を消すための購入</span></a><a href="#ja-4"><small aria-hidden="true">04</small><span>お問い合わせと保存期間</span></a><a href="#ja-5"><small aria-hidden="true">05</small><span>法的根拠と安全管理</span></a><a href="#ja-6"><small aria-hidden="true">06</small><span>利用者と保護者の権利</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>ゲームの進み具合は端末に保存されます。広告は子どもにも適した内容で、誰に対しても個人に合わせた広告は表示しません。購入できるのは広告を消すオプションだけです。購入は任意です。</p><p>未成年の方は、購入したりメールを送ったりする前に、保護者に相談してください。</p></div></div>
+<section id="ja-1" tabindex="-1"><h2>セーブデータ</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> は、集めたアイテム、クリアしたステージと獲得した星、自己ベストタイムを端末に保存します。続きから遊んだり、記録を確認したりできます。ゲームのアカウントを作る必要はありません。セーブデータのコピーが開発者に送られることもありません。</p>
+<p>一時停止すると、背景をぼかすためにゲーム画面の画像を一時的にメモリに保存します。一時停止画面を閉じると画像は破棄されます。この機能は端末のカメラや写真ライブラリにはアクセスしません。</p>
+<p><strong>進み具合を消去するには</strong>、Android の「設定」で「アプリ」から <bdi dir="ltr">Alvaro Land 2</bdi> を開き、「ストレージ」で「データを消去」を選びます。アンインストールでも端末内のデータは消えます。Android のバックアップがある場合は、再インストール時に復元されることがあります。</p></section>
+<section id="ja-2" tabindex="-1"><h2>広告と子どもの保護</h2>
+<p>このゲームは13歳未満の子どもも対象としています。年齢が分からない場合も含め、すべての人に同じ保護措置を適用します。Android の広告 ID や興味・関心のプロファイルは使いません。過去の訪問履歴に基づく広告も表示しません。</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> が広告リクエストを管理し、<bdi dir="ltr">Unity Ads</bdi> が表示する場面に応じた広告を配信します。子ども向けの保護設定を示す信号を受け取った Unity は、おおよその地域を判断するために IP アドレスを、広告配信のためにインストールごとの識別子を使うことがあります。広告の表示、クリック、技術的なエラーなどの情報は、効果測定、請求、不正防止にも使われます。</p>
+<p>Unity は必要な情報を ironSource などの関連会社や技術サービスの委託先と共有することがあります。<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity のプライバシーポリシー</a>によると、インストールにひも付く一部の操作記録や広告取引の記録は最長24か月間保存されることがあります。保護者の方は <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a> にも連絡できます。</p></section>
+<section id="ja-3" tabindex="-1"><h2>広告を消すための購入</h2>
+<p>広告を消すオプションを購入すると、<bdi dir="ltr">Google Play</bdi> が Google アカウントを通じて決済を処理します。ゲームは商品、購入状況、購入トークンを確認してオプションを有効にします。開発者がカード番号の全桁を受け取ることはありません。</p>
+<p>セーブデータを消しても購入は取り消されず、Google の記録も消えません。Google は税務、会計、不正防止のために記録を保持することがあります。<a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>と<a href="https://policies.google.com/technologies/retention?hl=ja">Google のデータ保持期間</a>をご確認ください。</p></section>
+<section id="ja-4" tabindex="-1"><h2>お問い合わせと保存期間</h2>
+<p><a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> にメールを送ると、データ管理者とメールサービス提供者が、回答のためにメールアドレスと本文を取り扱います。パスワード、カード情報、必要のない子どもの個人情報は送らないでください。</p>
+<p>お問い合わせへの対応が終わったら、メールを削除します。法的義務の履行や紛争への対応に必要な情報のみ、該当する期間に限り保持します。ゲームを削除しても、メールやすでにサービス提供者に送られたデータは消えません。</p></section>
+<section id="ja-5" tabindex="-1"><h2>法的根拠と安全管理</h2>
+<p>EU 一般データ保護規則（GDPR）が適用される場合、サービスの提供と購入処理に必要なデータを、契約の履行のために取り扱います。お問い合わせへの回答、場面に応じた広告による運営費の確保、不正防止は、利用者の権利が優先する場合を除き、正当な利益に基づきます。特に子どもの権利を重視します。適用される法的義務も守ります。</p>
+<p>同意が必要な場合は、対象となる処理や端末へのアクセスの前に同意を求めます。必要に応じて保護者の同意または許可を求めます。同意が必要な場合、同意を得るまで広告サービスを開始しません。同意はメールで撤回できます。撤回前の処理には影響しません。</p>
+<p>お問い合わせ内容へのアクセスを制限しています。Unity の広告サービスは通信中のデータを暗号化します。提供者は米国など欧州経済領域外でデータを処理する場合があります。必要に応じて十分性認定や標準契約条項に基づいて移転します。適用される保護措置の写しを請求できます。</p></section>
+<section id="ja-6" tabindex="-1"><h2>利用者と保護者の権利</h2>
+<p>適用される法律に基づき、<a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> 宛てにデータの開示、訂正、削除、処理の制限やデータポータビリティを請求したり、処理に異議を申し立てたりできます。保護者は子どものデータを確認し、削除を求め、今後の収集や利用を拒否できます。本人確認や代理権の確認に必要な最小限の情報をお願いする場合があります。</p>
+<p>お住まいの地域のデータ保護監督機関に苦情を申し立てることができます。スペインでは<a href="https://www.aepd.es/">スペインのデータ保護機関（AEPD）</a>に連絡できます。内容に変更があった場合は、更新日とともにこのページに掲載します。</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#ja">ページの先頭へ ↑</a></footer>
+</div></div>
+</article>
+<article lang="zh-Hans" dir="ltr" id="zh" aria-labelledby="zh-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="zh-title">隐私政策</h1>
+<time datetime="2026-12-17">最后更新于 2026 年 12 月 17 日</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh" aria-current="true">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">开发者及数据控制者</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="本页目录" class="toc"><span class="by">本页目录</span><a href="#zh-1"><small aria-hidden="true">01</small><span>游戏存档</span></a><a href="#zh-2"><small aria-hidden="true">02</small><span>广告与儿童保护</span></a><a href="#zh-3"><small aria-hidden="true">03</small><span>购买移除广告功能</span></a><a href="#zh-4"><small aria-hidden="true">04</small><span>联系我们与数据保留</span></a><a href="#zh-5"><small aria-hidden="true">05</small><span>法律依据与安全措施</span></a><a href="#zh-6"><small aria-hidden="true">06</small><span>你和家人的权利</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>游戏进度保存在你的设备上。所有广告都适合儿童，且不会针对任何人进行个性化推荐。游戏中唯一可以购买的功能是移除广告，你可以自行决定是否购买。</p><p>如果你未成年，请在购买或发送邮件之前请家长帮忙。</p></div></div>
+<section id="zh-1" tabindex="-1"><h2>游戏存档</h2>
+<p><bdi dir="ltr">Alvaro Land 2</bdi> 在你的设备上保存已获得的收藏品、通关的关卡和星数，以及个人最佳用时。这样你可以继续游戏并查看自己的纪录。你无需注册游戏账号，开发者也不会收到你的存档副本。</p>
+<p>暂停时，游戏会在内存中临时保留一张游戏画面，用来模糊背景。关闭暂停界面后，图片就会被丢弃。此功能不会访问你的相机或相册。</p>
+<p><strong>如需删除进度</strong>，请打开 Android 设置，在“应用”中找到 <bdi dir="ltr">Alvaro Land 2</bdi>，选择“存储空间”，再选择“清除数据”。你也可以卸载游戏。这些操作会清除本机进度。如果 Android 曾备份游戏数据，重新安装时可能会恢复存档。</p></section>
+<section id="zh-2" tabindex="-1"><h2>广告与儿童保护</h2>
+<p>本游戏也面向未满 13 岁的儿童。我们对所有人采取相同的保护措施，包括年龄未知的用户。我们不使用 Android 广告 ID，不建立兴趣画像，也不根据之前的访问记录投放广告。</p>
+<p><bdi dir="ltr">Unity LevelPlay</bdi> 管理广告请求，<bdi dir="ltr">Unity Ads</bdi> 根据当前场景展示广告。Unity 收到儿童保护信号后，可能会使用 IP 地址判断大致地区，并使用本次安装的标识符来投放广告。广告展示、点击和技术故障等事件也会用于衡量效果、结算费用及防范欺诈。</p>
+<p>Unity 可能会与包括 ironSource 在内的关联公司及技术服务商共享必要的数据。根据<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">《Unity 隐私政策》</a>，与安装标识符相关的部分互动记录及广告交易记录可能保留最长 24 个月。家长也可以联系 <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>。</p></section>
+<section id="zh-3" tabindex="-1"><h2>购买移除广告功能</h2>
+<p>如果你选择移除广告，<bdi dir="ltr">Google Play</bdi> 将通过你的 Google 账号处理付款。游戏会核对商品、购买状态和购买令牌，以启用该功能。开发者不会收到你的完整银行卡号。</p>
+<p>删除游戏进度不会取消购买，也不会删除 Google 的记录。Google 可能因税务、会计核算和防范欺诈而保留交易记录。详情请查看<a href="https://policies.google.com/privacy?hl=zh-CN">《Google 隐私政策》</a>和<a href="https://policies.google.com/technologies/retention?hl=zh-CN">Google 的数据保留期限</a>。</p></section>
+<section id="zh-4" tabindex="-1"><h2>联系我们与数据保留</h2>
+<p>如果你给 <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> 发邮件，数据控制者和邮件服务商会处理你的邮箱地址和邮件内容，以便回复你。请勿发送密码、银行卡信息或与问题无关的儿童信息。</p>
+<p>问题解决后，我们会删除邮件。只有为履行法律义务或应对索赔确有必要的信息才会在相应期限内保留。卸载游戏不会删除邮件或已经发送给服务商的数据。</p></section>
+<section id="zh-5" tabindex="-1"><h2>法律依据与安全措施</h2>
+<p>在适用《通用数据保护条例》（GDPR）的地区，我们为履行合同而处理提供服务和管理购买所需的数据。解答问题、通过场景广告为游戏提供资金和防范欺诈的依据是正当利益，除非你的权利应当优先。我们尤其重视儿童的权利，并履行适用的法律义务。</p>
+<p>如果需要同意，我们会在进行相关处理或访问设备之前征得同意。必要时，须由家长或法定监护人同意或授权。在需要同意的情况下，获得同意之前不会启动广告服务。你可以通过电子邮件联系我们撤回同意，这不会影响撤回前的处理。</p>
+<p>我们限制对咨询邮件的访问。Unity 的广告服务会加密传输中的数据。服务商可能在欧洲经济区以外的地区（包括美国）处理数据。如有需要，数据传输将以充分性决定或标准合同条款为依据。你可以索取相关保障措施的副本。</p></section>
+<section id="zh-6" tabindex="-1"><h2>你和家人的权利</h2>
+<p>根据适用法律，你可以发邮件至 <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>，请求查阅、更正、删除、限制处理或转移你的数据，也可以对处理提出异议。家长或监护人还可以查看孩子的数据，要求删除，并拒绝进一步收集或使用。我们可能会要求提供核实身份及监护资格所需的最少信息。</p>
+<p>你可以向所在地的数据保护机构投诉。在西班牙，你可以联系<a href="https://www.aepd.es/">西班牙数据保护局（AEPD）</a>。如有变更，我们会在本页发布新版本并标明更新日期。</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#zh">返回顶部 ↑</a></footer>
+</div></div>
+</article>
+<article lang="ar" dir="rtl" id="ar" aria-labelledby="ar-title">
+<header class="hero">
+<div class="scene" aria-hidden="true"><svg aria-hidden="true" focusable="false"><use href="#land"/></svg></div>
+<div class="container">
+<div class="brand" dir="ltr"><svg aria-hidden="true" focusable="false"><use href="#star"/></svg><span>Alvaro Land <b>2</b></span></div>
+<h1 tabindex="-1" id="ar-title">سياسة الخصوصية</h1>
+<time datetime="2026-12-17">آخر تحديث في ١٧ ديسمبر ٢٠٢٦</time></div>
+</header>
+<div class="bar"><nav class="languages container" dir="ltr" lang="en" aria-label="Languages"><a lang="es" hreflang="es" dir="auto" href="#es">Español</a><a lang="en" hreflang="en" dir="auto" href="#en">English</a><a lang="pt-PT" hreflang="pt-PT" dir="auto" href="#pt">Português</a><a lang="it" hreflang="it" dir="auto" href="#it">Italiano</a><a lang="de" hreflang="de" dir="auto" href="#de">Deutsch</a><a lang="fr" hreflang="fr" dir="auto" href="#fr">Français</a><a lang="ja" hreflang="ja" dir="auto" href="#ja">日本語</a><a lang="zh-Hans" hreflang="zh-Hans" dir="auto" href="#zh">简体中文</a><a lang="ar" hreflang="ar" dir="auto" href="#ar" aria-current="true">العربية</a></nav></div>
+<div class="layout container">
+<aside>
+<address><span class="by">المطوّر والمسؤول عن معالجة البيانات</span><bdi class="who" dir="ltr">Álvaro García Dale</bdi> <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a></address>
+<nav aria-label="محتويات الصفحة" class="toc"><span class="by">محتويات الصفحة</span><a href="#ar-1"><small aria-hidden="true">٠١</small><span>تقدّمك في اللعبة</span></a><a href="#ar-2"><small aria-hidden="true">٠٢</small><span>الإعلانات وحماية الأطفال</span></a><a href="#ar-3"><small aria-hidden="true">٠٣</small><span>شراء خيار إزالة الإعلانات</span></a><a href="#ar-4"><small aria-hidden="true">٠٤</small><span>الدعم ومدة الاحتفاظ بالبيانات</span></a><a href="#ar-5"><small aria-hidden="true">٠٥</small><span>الأسس القانونية والأمان</span></a><a href="#ar-6"><small aria-hidden="true">٠٦</small><span>حقوقك وحقوق أسرتك</span></a></nav>
+</aside>
+<div class="copy">
+<div class="intro"><svg aria-hidden="true" focusable="false"><use href="#heart"/></svg><div><p>يُحفظ تقدّمك في اللعبة على جهازك. الإعلانات مناسبة للأطفال وغير مخصّصة لأيّ لاعب. الشراء اختياري، والغرض الوحيد منه هو إزالة الإعلانات.</p><p>إذا كنت قاصرًا، فاطلب مساعدة شخص بالغ قبل الشراء أو إرسال أي رسالة إلكترونية.</p></div></div>
+<section id="ar-1" tabindex="-1"><h2>تقدّمك في اللعبة</h2>
+<p>تحفظ لعبة <bdi dir="ltr">Alvaro Land 2</bdi> على جهازك العناصر التي جمعتها والمراحل التي أكملتها والنجوم التي حصلت عليها وأفضل أوقاتك. يتيح لك ذلك متابعة اللعب ومراجعة أرقامك القياسية. لا تحتاج إلى إنشاء حساب للعبة، ولا يحصل المطوّر على نسخة من تقدّمك المحفوظ.</p>
+<p>عند إيقاف اللعب مؤقتًا، تحتفظ اللعبة بصورة من شاشة اللعب في الذاكرة لتمويه الخلفية. تُحذف الصورة عند إغلاق شاشة الإيقاف المؤقت. لا تستخدم هذه الميزة الكاميرا ولا تصل إلى معرض الصور.</p>
+<p><strong>لمسح تقدّمك</strong>، افتح إعدادات أندرويد وابحث عن <bdi dir="ltr">Alvaro Land 2</bdi> ضمن «التطبيقات»، ثم اختر «مساحة التخزين» و«محو البيانات». يمكنك أيضًا إلغاء تثبيت اللعبة. ستفقد بذلك التقدّم المحفوظ على جهازك. إذا كان أندرويد قد أنشأ نسخة احتياطية فقد يستعيدها عند إعادة التثبيت.</p></section>
+<section id="ar-2" tabindex="-1"><h2>الإعلانات وحماية الأطفال</h2>
+<p>اللعبة موجّهة أيضًا إلى الأطفال دون سن ١٣ عامًا. نطبّق الحماية نفسها على الجميع حتى عندما لا نعرف عمر اللاعب. لا نستخدم معرّف الإعلانات في أندرويد ولا ملفات الاهتمامات، ولا نعرض إعلانات تستند إلى زيارات سابقة.</p>
+<p>تدير خدمة <bdi dir="ltr">Unity LevelPlay</bdi> طلبات الإعلانات، وتعرض خدمة <bdi dir="ltr">Unity Ads</bdi> إعلانات تناسب سياق اللعب. عند تلقّي إشارة حماية الأطفال، قد تستخدم شركة Unity عنوان بروتوكول الإنترنت لتحديد منطقتك التقريبية ومعرّفًا خاصًا بتثبيت اللعبة لعرض الإعلانات. وتُعالج أيضًا معلومات عن مرات ظهور الإعلانات والنقرات والأعطال التقنية لقياس الأداء وإعداد الفواتير ومنع الاحتيال.</p>
+<p>قد تشارك Unity البيانات الضرورية مع الشركات التابعة لها، ومنها ironSource، ومع مزوّدي الخدمات التقنية. ووفقًا لما ورد في <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">سياسة خصوصية Unity</a>، قد تُحفظ بعض سجلات التفاعل المرتبطة بالتثبيت وسجلات المعاملات الإعلانية لمدة تصل إلى ٢٤ شهرًا. ويمكن للأسر أيضًا التواصل عبر <a href="mailto:DPO@unity3d.com"><bdi dir="ltr">DPO@unity3d.com</bdi></a>.</p></section>
+<section id="ar-3" tabindex="-1"><h2>شراء خيار إزالة الإعلانات</h2>
+<p>إذا اخترت إزالة الإعلانات، تتولى خدمة <bdi dir="ltr">Google Play</bdi> معالجة الدفع من خلال حسابك على Google. تتحقق اللعبة من المنتج وحالة الشراء ورمز التحقق الخاص بالعملية لتفعيل الخيار. لا يحصل المطوّر على رقم بطاقتك بالكامل.</p>
+<p>مسح تقدّمك لا يلغي عملية الشراء ولا يمحو سجلات Google. قد تحتفظ Google بهذه السجلات لأغراض ضريبية ومحاسبية ولمنع الاحتيال. يمكنك مراجعة <a href="https://policies.google.com/privacy?hl=ar">سياسة خصوصية Google</a> و<a href="https://policies.google.com/technologies/retention?hl=ar">مدد احتفاظ Google بالبيانات</a>.</p></section>
+<section id="ar-4" tabindex="-1"><h2>الدعم ومدة الاحتفاظ بالبيانات</h2>
+<p>إذا راسلتنا عبر <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a>، يعالج المسؤول عن البيانات ومزوّد البريد الإلكتروني عنوان بريدك ومحتوى الرسالة للرد عليك. لا ترسل كلمات مرور أو بيانات بطاقات الدفع أو أي معلومات غير ضرورية عن الأطفال.</p>
+<p>نحذف الرسائل بعد معالجة الطلب، ولا نحتفظ إلا بما يلزم للوفاء بالالتزامات القانونية أو الدفاع في حال وجود مطالبات، وذلك خلال المدد المعمول بها. لا يؤدي إلغاء تثبيت اللعبة إلى حذف الرسائل أو البيانات التي سبق إرسالها إلى مزوّدي الخدمات.</p></section>
+<section id="ar-5" tabindex="-1"><h2>الأسس القانونية والأمان</h2>
+<p>عندما تسري اللائحة العامة لحماية البيانات في الاتحاد الأوروبي، نعالج البيانات اللازمة لتقديم الخدمة وإدارة الشراء تنفيذًا للعقد. ونستند إلى المصلحة المشروعة للرد على الأسئلة وتمويل اللعبة بالإعلانات السياقية ومنع الاحتيال، ما لم تكن لحقوقك الأولوية. ونولي حقوق الأطفال اهتمامًا خاصًا ونلتزم بالواجبات القانونية السارية.</p>
+<p>إذا كانت الموافقة مطلوبة، نطلبها قبل معالجة البيانات المعنية أو الوصول إلى الجهاز. وعند الاقتضاء، يجب أن يوافق أحد الوالدين أو الوصي القانوني أو أن يأذن بذلك. عندما تكون الموافقة مطلوبة، لا نبدأ تشغيل خدمات الإعلانات قبل الحصول عليها. يمكنك سحب موافقتك بمراسلتنا عبر البريد الإلكتروني دون التأثير في المعالجة السابقة.</p>
+<p>نقيّد الوصول إلى رسائل الدعم. وتشفّر خدمات Unity الإعلانية البيانات أثناء نقلها. قد يعالج مزوّدو الخدمات البيانات خارج المنطقة الاقتصادية الأوروبية، بما في ذلك الولايات المتحدة. وعند الاقتضاء، يستند نقل البيانات إلى قرارات كفاية الحماية أو البنود التعاقدية القياسية. يمكنك طلب نسخة من الضمانات المطبّقة.</p></section>
+<section id="ar-6" tabindex="-1"><h2>حقوقك وحقوق أسرتك</h2>
+<p>يمكنك مراسلتنا عبر <a href="mailto:alvaroytceuta@gmail.com"><bdi dir="ltr">alvaroytceuta@gmail.com</bdi></a> لطلب الاطلاع على بياناتك أو تصحيحها أو حذفها أو تقييد معالجتها أو نقلها، أو للاعتراض على معالجتها وفقًا للقانون المعمول به. يمكن للوالدين أو الأوصياء أيضًا مراجعة بيانات الطفل وطلب حذفها ورفض جمعها أو استخدامها لاحقًا. وقد نطلب الحد الأدنى من المعلومات للتحقق من الهوية وصلاحية التمثيل القانوني.</p>
+<p>يمكنك تقديم شكوى إلى هيئة حماية البيانات في بلدك. في إسبانيا يمكنك التواصل مع <a href="https://www.aepd.es/">الوكالة الإسبانية لحماية البيانات (AEPD)</a>. إذا تغيّرت هذه السياسة فسننشر النسخة الجديدة هنا مع تاريخ التحديث.</p></section>
+<footer><bdi dir="ltr">Alvaro Land 2</bdi><a href="#ar">العودة إلى الأعلى ↑</a></footer>
+</div></div>
+</article>
+</main>
+<script>
+(()=>{
+ const pages=Array.from(document.querySelectorAll('article'));
+ const codes=pages.map(p=>p.id);
+ const first=navigator.language?.toLowerCase().split('-')[0];
+ const initial=codes.includes(first)?first:'es';
+ function show(firstLoad) {
+    const target=location.hash.substring(1);
+    const prefix=target.split('-')[0];
+    const current=document.getElementById(codes.includes(prefix)?prefix:initial);
+    pages.forEach(page=>page.hidden=page!==current);
+    document.documentElement.lang=current.lang;
+    document.documentElement.dir=current.dir;
+    const h=current.querySelector('h1');
+    document.title=h.textContent+' · Alvaro Land 2';
+    const item=document.getElementById(target);
+    if(item && current.contains(item) && item.tagName==='SECTION'){
+       item.scrollIntoView();
+       if(!firstLoad)item.focus({preventScroll:true});
+    }else{
+       if(!firstLoad)h.focus({preventScroll:true});
+       window.scrollTo(0,0);
+    }
+ }
+ show(true);
+ window.addEventListener('hashchange',()=>show(false));
+})();
+</script>
+</body></html>
